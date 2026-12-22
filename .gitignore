@@ -5,3 +5,4 @@ dist/
 .vscode/
 *.sqlite*
 *.db
+DOC-CODE.md

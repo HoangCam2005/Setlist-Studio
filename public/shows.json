@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "artist": "Mây Lang Thang",
+    "genre": "Indie Pop",
+    "day": 0,
+    "stage": "Solar",
+    "start": 960,
+    "end": 1015,
+    "art": 10,
+    "bio": "Bộ đôi đến từ Đà Lạt viết nhạc trong những chuyến xe đêm. Tại Sóng, họ mở màn bằng guitar thùng và hai giọng hát.",
+    "songs": [
+      "Sương mai",
+      "Lưng đèo",
+      "Cửa kính"
+    ]
+  },
+  {
+    "id": 2,
+    "artist": "The Satellites",
+    "genre": "Rock",
+    "day": 0,
+    "stage": "Solar",
+    "start": 1045,
+    "end": 1100,
+    "art": 7,
+    "bio": "Bốn người bạn quen nhau tại phòng tập đại học, mang đến những đoạn riff nhanh xen giữa các màn độc tấu trống.",
+    "songs": [
+      "Signal",
+      "Zero Gravity",
+      "Landing"
+    ]
+  },
+  {
+    "id": 3,
+    "artist": "Hạ Lam",
+    "genre": "R&B",
+    "day": 0,
+    "stage": "Solar",
+    "start": 1130,
+    "end": 1185,
+    "art": 12,
+    "bio": "Hạ Lam thu âm những âm thanh phố thị để làm nền cho giọng hát trầm và tiếng đàn điện.",
+    "songs": [
+      "Qua thềm",
+      "Màu khói",
+      "Nắng muộn"
+    ]
+  },
+  {
+    "id": 4,
+    "artist": "Neon River",
+    "genre": "Electronic",
+    "day": 0,
+    "stage": "Solar",
+    "start": 1215,
+    "end": 1270,
+    "art": 15,
+    "bio": "Dự án biểu diễn điện tử kết hợp bộ tổng hợp âm thanh và các đoạn phim quay bên sông.",
+    "songs": [
+      "Current",
+      "Afterglow",
+      "Delta"
+    ]
+  },
+  {
+    "id": 5,
+    "artist": "Solstice",
+    "genre": "House",
+    "day": 0,
+    "stage": "Solar",
+    "start": 1300,
+    "end": 1355,
+    "art": 5,
+    "bio": "DJ kiêm nhà sản xuất theo đuổi những nhịp bass ấm và các bản phối dành cho sân khấu ngoài trời.",
+    "songs": [
+      "High Tide",
+      "Summer Loop",
+      "Dawn"
+    ]
+  },
+  {
+    "id": 6,
+    "artist": "Luna K",
+    "genre": "Dream Pop",
+    "day": 0,
+    "stage": "Lunar",
+    "start": 980,
+    "end": 1040,
+    "art": 2,
+    "bio": "Luna K bắt đầu với những bản thu trong phòng ngủ. Cô mang đến sân khấu Lunar tiếng guitar phủ vang và những bè hát nhiều lớp.",
+    "songs": [
+      "Pha lê",
+      "Sau màn sương",
+      "Moonlight"
+    ]
+  },
+  {
+    "id": 7,
+    "artist": "Slow Motion",
+    "genre": "Soul",
+    "day": 0,
+    "stage": "Lunar",
+    "start": 1065,
+    "end": 1125,
+    "art": 19,
+    "bio": "Ban nhạc năm thành viên tái hiện không khí của những buổi diễn nhỏ trong quán cà phê với piano điện và kèn đồng.",
+    "songs": [
+      "Breathe",
+      "Blue Room",
+      "Slow Dance"
+    ]
+  },
+  {
+    "id": 8,
+    "artist": "Bình Minh",
+    "genre": "Indie Pop",
+    "day": 0,
+    "stage": "Lunar",
+    "start": 1150,
+    "end": 1210,
+    "art": 14,
+    "bio": "Bình Minh viết về những cuộc gặp ngắn trong thành phố. Phiên bản live có thêm bè dây.",
+    "songs": [
+      "Nhà ga",
+      "Tình cờ",
+      "Chạm"
+    ]
+  },
+  {
+    "id": 9,
+    "artist": "Paper Moon",
+    "genre": "Rock",
+    "day": 0,
+    "stage": "Lunar",
+    "start": 1235,
+    "end": 1295,
+    "art": 6,
+    "bio": "Trio rock tối giản sử dụng hai guitar và trống để tạo những đợt cao trào nối tiếp.",
+    "songs": [
+      "Fold",
+      "Silver",
+      "Eclipse"
+    ]
+  },
+  {
+    "id": 10,
+    "artist": "Violet Sky",
+    "genre": "R&B",
+    "day": 0,
+    "stage": "Lunar",
+    "start": 1320,
+    "end": 1380,
+    "art": 13,
+    "bio": "Giọng ca đến từ Đà Nẵng trình diễn các bản R&B đầu tay cùng ban nhạc đệm.",
+    "songs": [
+      "Ink",
+      "Lavender",
+      "Violet"
+    ]
+  },
+  {
+    "id": 11,
+    "artist": "Gió Lạ",
+    "genre": "Electronic",
+    "day": 0,
+    "stage": "Echo",
+    "start": 1005,
+    "end": 1055,
+    "art": 11,
+    "bio": "Gió Lạ dùng tiếng động thu ở chợ sớm, bến phà và đường phố để tạo những vòng lặp điện tử.",
+    "songs": [
+      "Làn gió",
+      "Giao lộ",
+      "Lạc sóng"
+    ]
+  },
+  {
+    "id": 12,
+    "artist": "Stereo Kid",
+    "genre": "House",
+    "day": 0,
+    "stage": "Echo",
+    "start": 1090,
+    "end": 1140,
+    "art": 18,
+    "bio": "Stereo Kid phối nhạc trực tiếp từ các đĩa vinyl, kết hợp tiết tấu disco với house.",
+    "songs": [
+      "Spin",
+      "Static",
+      "Room 8"
+    ]
+  },
+  {
+    "id": 13,
+    "artist": "Sương",
+    "genre": "Dream Pop",
+    "day": 0,
+    "stage": "Echo",
+    "start": 1175,
+    "end": 1225,
+    "art": 8,
+    "bio": "Sương hát những câu chuyện mùa mưa trên nền đàn phím và tiếng guitar ngân dài.",
+    "songs": [
+      "Mờ xa",
+      "Mây thấp",
+      "Ướt vai"
+    ]
+  },
+  {
+    "id": 14,
+    "artist": "Radio Club",
+    "genre": "Soul",
+    "day": 0,
+    "stage": "Echo",
+    "start": 1260,
+    "end": 1310,
+    "art": 16,
+    "bio": "Nhóm nhạc khởi đầu từ một chương trình phát thanh sinh viên. Đêm diễn có phần ứng tác cùng khán giả.",
+    "songs": [
+      "FM",
+      "Late Call",
+      "Frequency"
+    ]
+  },
+  {
+    "id": 15,
+    "artist": "Nửa Đêm",
+    "genre": "Indie Pop",
+    "day": 0,
+    "stage": "Echo",
+    "start": 1345,
+    "end": 1395,
+    "art": 4,
+    "bio": "Nửa Đêm kể chuyện người trẻ trong những ca làm đêm ở Sài Gòn.",
+    "songs": [
+      "Đèn vàng",
+      "Quán khuya",
+      "Chờ sáng"
+    ]
+  },
+  {
+    "id": 16,
+    "artist": "Bờ Cát",
+    "genre": "Rock",
+    "day": 1,
+    "stage": "Solar",
+    "start": 960,
+    "end": 1015,
+    "art": 1,
+    "bio": "Ban nhạc miền biển mở ngày thứ hai với trống dồn và guitar điện.",
+    "songs": [
+      "Dấu chân",
+      "Sóng lớn",
+      "Bãi vắng"
+    ]
+  },
+  {
+    "id": 17,
+    "artist": "The Quiet Hours",
+    "genre": "R&B",
+    "day": 1,
+    "stage": "Solar",
+    "start": 1045,
+    "end": 1100,
+    "art": 17,
+    "bio": "Hai giọng ca cùng chia sẻ sân khấu trong một set nhạc chậm lấy cảm hứng từ nhật ký.",
+    "songs": [
+      "Pages",
+      "Window",
+      "Still"
+    ]
+  },
+  {
+    "id": 18,
+    "artist": "Koi",
+    "genre": "Electronic",
+    "day": 1,
+    "stage": "Solar",
+    "start": 1130,
+    "end": 1185,
+    "art": 9,
+    "bio": "Koi biểu diễn với bộ điều khiển MIDI và các lớp âm thanh gợi chuyển động dưới nước.",
+    "songs": [
+      "Ripple",
+      "Deep Blue",
+      "Surface"
+    ]
+  },
+  {
+    "id": 19,
+    "artist": "Blue Hotel",
+    "genre": "House",
+    "day": 1,
+    "stage": "Solar",
+    "start": 1215,
+    "end": 1270,
+    "art": 20,
+    "bio": "Blue Hotel xây dựng set nhạc như hành trình xuyên qua các căn phòng trong một khách sạn ven biển.",
+    "songs": [
+      "Lobby",
+      "Room 9",
+      "Checkout"
+    ]
+  },
+  {
+    "id": 20,
+    "artist": "Fika",
+    "genre": "Dream Pop",
+    "day": 1,
+    "stage": "Solar",
+    "start": 1300,
+    "end": 1355,
+    "art": 6,
+    "bio": "Fika kết hợp giọng hát thì thầm với những giai điệu nhẹ trên đàn phím cổ.",
+    "songs": [
+      "Coffee",
+      "Porcelain",
+      "Sunday"
+    ]
+  },
+  {
+    "id": 21,
+    "artist": "Mưa Rào",
+    "genre": "Soul",
+    "day": 1,
+    "stage": "Lunar",
+    "start": 980,
+    "end": 1040,
+    "art": 12,
+    "bio": "Mưa Rào làm mới các sáng tác đầu tay với phần đệm soul của ban nhạc bốn người.",
+    "songs": [
+      "Hiên nhà",
+      "Cơn rào",
+      "Cầu vồng"
+    ]
+  },
+  {
+    "id": 22,
+    "artist": "Cloud Atlas",
+    "genre": "Indie Pop",
+    "day": 1,
+    "stage": "Lunar",
+    "start": 1065,
+    "end": 1125,
+    "art": 7,
+    "bio": "Nhóm viết nhạc từ các tấm bưu thiếp gửi cho nhau trong thời gian sống xa thành phố.",
+    "songs": [
+      "Postcard",
+      "North",
+      "Home"
+    ]
+  },
+  {
+    "id": 23,
+    "artist": "Linh Đan",
+    "genre": "Rock",
+    "day": 1,
+    "stage": "Lunar",
+    "start": 1150,
+    "end": 1210,
+    "art": 14,
+    "bio": "Linh Đan chuyển những sáng tác acoustic thành các bản rock với phần guitar do chính cô chơi.",
+    "songs": [
+      "Vết xước",
+      "Rực cháy",
+      "Tự do"
+    ]
+  },
+  {
+    "id": 24,
+    "artist": "Kite Theory",
+    "genre": "R&B",
+    "day": 1,
+    "stage": "Lunar",
+    "start": 1235,
+    "end": 1295,
+    "art": 10,
+    "bio": "Kite Theory bắt đầu từ những buổi thu thử tại nhà và phát triển thành một nhóm R&B độc lập.",
+    "songs": [
+      "String",
+      "Glide",
+      "Lift"
+    ]
+  },
+  {
+    "id": 25,
+    "artist": "Orbit",
+    "genre": "Electronic",
+    "day": 1,
+    "stage": "Lunar",
+    "start": 1320,
+    "end": 1380,
+    "art": 15,
+    "bio": "Orbit phối hợp máy đánh trống với tín hiệu ánh sáng chạy đồng bộ theo nhịp.",
+    "songs": [
+      "Gravity",
+      "Axis",
+      "Return"
+    ]
+  },
+  {
+    "id": 26,
+    "artist": "Mùa Hè",
+    "genre": "House",
+    "day": 1,
+    "stage": "Echo",
+    "start": 1005,
+    "end": 1055,
+    "art": 8,
+    "bio": "Mùa Hè phát triển các bản phối lấy cảm hứng từ những đêm nhảy bên bờ biển.",
+    "songs": [
+      "Cát nóng",
+      "Gió nồm",
+      "Biển đêm"
+    ]
+  },
+  {
+    "id": 27,
+    "artist": "Echo Park",
+    "genre": "Dream Pop",
+    "day": 1,
+    "stage": "Echo",
+    "start": 1090,
+    "end": 1140,
+    "art": 2,
+    "bio": "Echo Park dùng những đoạn guitar lặp để tạo không gian âm thanh như một công viên lúc chiều tà.",
+    "songs": [
+      "Leaves",
+      "Bench",
+      "Twilight"
+    ]
+  },
+  {
+    "id": 28,
+    "artist": "Low Key",
+    "genre": "Soul",
+    "day": 1,
+    "stage": "Echo",
+    "start": 1175,
+    "end": 1225,
+    "art": 19,
+    "bio": "Low Key đưa giọng hát xuống quãng thấp, giữ phần đệm tối giản với bass và piano.",
+    "songs": [
+      "Warmth",
+      "Honey",
+      "Stay"
+    ]
+  },
+  {
+    "id": 29,
+    "artist": "Drift",
+    "genre": "Indie Pop",
+    "day": 1,
+    "stage": "Echo",
+    "start": 1260,
+    "end": 1310,
+    "art": 13,
+    "bio": "Drift sáng tác trên những hành trình ven biển, thu tiếng sóng làm phần mở đầu mỗi buổi diễn.",
+    "songs": [
+      "Coast",
+      "Waves",
+      "Distance"
+    ]
+  },
+  {
+    "id": 30,
+    "artist": "Pulse One",
+    "genre": "Rock",
+    "day": 1,
+    "stage": "Echo",
+    "start": 1345,
+    "end": 1395,
+    "art": 5,
+    "bio": "Pulse One khép lại đêm diễn bằng màn đối đáp giữa guitar và trống.",
+    "songs": [
+      "Rush",
+      "Impact",
+      "Final Beat"
+    ]
+  }
+]

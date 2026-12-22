@@ -1,0 +1,405 @@
+body {
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 14px;
+  background: #0c0c10;
+}
+.brand,
+h4,
+article small,
+.hours span {
+  font-family: "Space Grotesk Variable", "Be Vietnam Pro", sans-serif;
+}
+nav {
+  height: 84px;
+}
+.brand {
+  font-size: 32px;
+  letter-spacing: -1.7px;
+}
+header {
+  position: relative;
+  background:
+    linear-gradient(95deg, #170b31 2%, #341552cb 35%, transparent 75%),
+    linear-gradient(0deg, #2706346e, #ce27bf21),
+    url("./live.jpg") center 54% / cover;
+  padding: 42px 48px;
+  overflow: hidden;
+  border-radius: 24px;
+}
+header:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    110deg,
+    transparent 0 3px,
+    #00000009 3px 4px
+  );
+  pointer-events: none;
+}
+header small {
+  color: #ecdefe;
+  font-size: 11px;
+}
+h1 {
+  font-weight: 800;
+  letter-spacing: -0.076em;
+  font-size: clamp(42px, 6vw, 83px);
+  line-height: 1.05;
+  margin: 22px 0 18px;
+}
+header .accent {
+  margin-top: 28px;
+  border-radius: 30px;
+  padding: 13px 21px;
+}
+h3 {
+  letter-spacing: -0.6px;
+}
+h3 span {
+  font-size: 12px;
+  letter-spacing: 0;
+}
+article {
+  padding: 13px;
+  gap: 0;
+  position: relative;
+  transition: 0.2s;
+}
+article:hover {
+  transform: translateY(-2px);
+  border-color: var(--c);
+}
+.show,
+.show:hover {
+  flex: 1;
+  padding: 0;
+  background: none;
+  border-radius: 8px;
+  text-align: left;
+  gap: 14px;
+}
+.show img {
+  width: clamp(64px, 6.3vw, 92px);
+  height: 92px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+article small {
+  font-size: 13px;
+  color: var(--c);
+  font-weight: 600;
+}
+h4 {
+  font-size: 21px;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+article span {
+  font-size: 12px;
+}
+.actions {
+  display: grid;
+  align-self: stretch;
+  align-content: space-between;
+  justify-items: center;
+}
+button.like,
+button.like:hover {
+  color: #a6a3b2;
+  border: 0;
+  padding: 6px;
+  background: transparent;
+}
+button.like.on,
+button.like:hover {
+  color: #fe7eaa;
+  background: none;
+}
+.plus {
+  background: #383840;
+  border-radius: 40px;
+  padding: 8px;
+}
+.plus svg {
+  width: 16px;
+  height: 16px;
+}
+.saved .show {
+  background: none;
+  color: white;
+}
+.modes {
+  display: flex;
+  background: #202027;
+  border-radius: 11px;
+  padding: 4px;
+}
+.modes button {
+  padding: 9px;
+  border-radius: 8px;
+}
+.mydays {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+}
+.gap {
+  margin: 20px 0 7px;
+  font-size: 13px;
+  color: #bcbccc;
+}
+.scroll {
+  overflow: auto;
+}
+.timeline {
+  min-width: 970px;
+  padding: 15px;
+}
+.hours {
+  display: grid;
+  margin-left: 84px;
+  grid-template-columns: repeat(8, 1fr);
+}
+.timeline section {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+}
+.timeline h3 {
+  width: 84px;
+  font-size: 17px;
+}
+.track {
+  flex: 1;
+  position: relative;
+  height: 114px;
+  background: repeating-linear-gradient(
+    90deg,
+    #33333c 0 1px,
+    #191920 1px 12.5%
+  );
+  border-radius: 9px;
+}
+.track button {
+  position: absolute;
+  top: 6px;
+  height: 102px;
+  border-radius: 8px;
+  display: block;
+  text-align: left;
+  padding: 9px;
+  font-size: 12px;
+  color: var(--c);
+  background: color-mix(in srgb, var(--c) 18%, #181820);
+  border-left: 3px solid var(--c);
+}
+.track button:hover,
+.track button.marked {
+  background: #cdff5e;
+  color: #171717;
+}
+.track strong {
+  display: block;
+  font-size: 14px;
+  margin-top: 6px;
+}
+dialog {
+  max-height: 85dvh;
+}
+dialog::backdrop {
+  backdrop-filter: blur(5px);
+}
+.close {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  border-radius: 50%;
+  padding: 10px;
+  background: #141417;
+}
+.cover {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.slot {
+  display: flex;
+  justify-content: space-between;
+}
+.undo {
+  position: fixed;
+  display: flex;
+  align-items: center;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 10px 6px 18px;
+  background: #303039;
+  border-radius: 40px;
+  box-shadow: 0 6px 32px #0009;
+  white-space: nowrap;
+  z-index: 2;
+  font-size: 13px;
+}
+.undo button {
+  padding: 10px;
+  color: #ccff55;
+}
+@media (max-width: 1020px) {
+  .show img {
+    width: 57px;
+    height: 76px;
+  }
+  .show {
+    gap: 8px;
+  }
+  h4 {
+    font-size: 17px;
+  }
+  article {
+    padding: 10px;
+  }
+  article small {
+    font-size: 11px;
+  }
+  .grid {
+    gap: 10px;
+  }
+  .tools label {
+    max-width: 220px;
+  }
+}
+@media (max-width: 900px) {
+  .tools label {
+    max-width: none;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .show img {
+    width: 80px;
+    height: 78px;
+  }
+  .show {
+    gap: 14px;
+  }
+  h4 {
+    font-size: 20px;
+  }
+  .mydays {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 720px) {
+  nav {
+    flex-wrap: wrap;
+    height: auto;
+    justify-content: space-between;
+    gap: 0;
+    padding: 14px 0;
+  }
+  .brand {
+    width: 100%;
+    font-size: 27px;
+    margin-bottom: 6px;
+  }
+  nav button {
+    font-size: 12px;
+  }
+  header {
+    padding: 24px 16px;
+  }
+  header small {
+    font-size: 9px;
+  }
+  h1 {
+    font-size: 9.6vw;
+  }
+  header .accent {
+    font-size: 12px;
+    margin-top: 19px;
+  }
+  .tools {
+    gap: 6px;
+  }
+  .tools label {
+    flex: 1;
+    min-width: 105px;
+  }
+  .tools input {
+    width: 52px;
+  }
+  .tools select {
+    max-width: 115px;
+  }
+  .modes button {
+    padding: 7px;
+  }
+  .tools .days button {
+    font-size: 12px;
+  }
+  dialog {
+    padding: 18px;
+  }
+  h3 {
+    margin: 6px 0 14px;
+  }
+  .grid {
+    gap: 19px;
+  }
+  .note {
+    font-size: 12px;
+  }
+}
+.grid.single {
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (max-width: 1150px) {
+  .tools .days {
+    width: 100%;
+  }
+  .tools .days button {
+    flex: 1;
+    justify-content: center;
+  }
+  .tools label {
+    flex: 1;
+    max-width: none;
+  }
+  .tools input {
+    flex: 1;
+    width: 70px;
+  }
+}
+@media (max-width: 720px) {
+  .tools label {
+    flex-basis: 100%;
+  }
+  .tools select {
+    max-width: none;
+    flex: 1;
+    font-size: 12px;
+    padding: 5px;
+  }
+  .tools .modes button {
+    padding: 6px;
+  }
+  .tools .modes svg {
+    width: 15px;
+  }
+}
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid #ccff55;
+  outline-offset: 2px;
+}
+
+section[data-stage="Lunar"] {
+  --c: #bd9bff;
+}
+section[data-stage="Echo"] {
+  --c: #65dfde;
+}
